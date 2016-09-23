@@ -1,0 +1,1 @@
+Current aim of this fork is to create a support for .mlb files - MosMLB tool, see src/mosmlb/README.md. Current branch is mosmlb-stage2, as we are at stage 2.
